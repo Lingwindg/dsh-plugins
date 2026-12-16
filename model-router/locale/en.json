@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model Router",
+    "description": "Route each task to the right model by complexity: cheap and fast for simple work, strong for hard work."
+  }
+}
