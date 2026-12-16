@@ -1,0 +1,41 @@
+{
+  "name": "@lingwindg/page-reader",
+  "version": "1.2.0",
+  "description": "把任意网页转成干净的 Markdown 并保留出处链接。",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plug-in",
+    "html",
+    "markdown",
+    "reader"
+  ],
+  "license": "MIT",
+  "author": "Lingwindg <3086751485@qq.com>",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9etro0-arch/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/9etro0-arch/dsh-plugins#readme"
+}
