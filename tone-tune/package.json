@@ -1,0 +1,41 @@
+{
+  "name": "@lingwindg/tone-tune",
+  "version": "0.3.9",
+  "description": "按指定语气档案改写文案，去除「AI 味」。",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plug-in",
+    "tone",
+    "rewrite",
+    "copywriting"
+  ],
+  "license": "MIT",
+  "author": "Lingwindg <3086751485@qq.com>",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9etro0-arch/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/9etro0-arch/dsh-plugins#readme"
+}
