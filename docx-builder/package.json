@@ -1,6 +1,6 @@
 {
   "name": "@lingwindg/docx-builder",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "用自然语言生成排版规范的 Word 报告与会议纪要。",
   "icon": "icon.svg",
   "keywords": [
