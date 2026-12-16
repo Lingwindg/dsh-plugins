@@ -1,0 +1,5 @@
+# @lingwindg/balance-widget bundle patch
+# 装进 DSH 后，这个 patch 把插件的行插入 profile 层栈。
+- insert:
+    - id: balance-widget
+      name: '@lingwindg/balance-widget'
