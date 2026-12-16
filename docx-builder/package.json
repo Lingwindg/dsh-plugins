@@ -1,0 +1,42 @@
+{
+  "name": "@lingwindg/docx-builder",
+  "version": "1.6.0",
+  "description": "用自然语言生成排版规范的 Word 报告与会议纪要。",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plug-in",
+    "docx",
+    "word",
+    "report",
+    "minutes"
+  ],
+  "license": "MIT",
+  "author": "Lingwindg <3086751485@qq.com>",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9etro0-arch/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/9etro0-arch/dsh-plugins#readme"
+}
