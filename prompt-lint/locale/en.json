@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt Lint",
+    "description": "Lint a prompt for ambiguities, injection risks and wasted tokens before you send it."
+  }
+}
