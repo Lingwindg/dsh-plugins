@@ -1,0 +1,42 @@
+{
+  "name": "@lingwindg/docx-outline",
+  "version": "1.0.0",
+  "description": "从 Word 文档自动抽取标题层级，生成可跳转大纲。",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plug-in",
+    "docx",
+    "outline",
+    "headings",
+    "navigate"
+  ],
+  "license": "MIT",
+  "author": "Lingwindg <3086751485@qq.com>",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9etro0-arch/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/9etro0-arch/dsh-plugins#readme"
+}
