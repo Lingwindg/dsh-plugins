@@ -1,0 +1,42 @@
+{
+  "name": "@lingwindg/media-desk",
+  "version": "2.7.2",
+  "description": "一句话记录灵感，生成脚本、封面与分镜。",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "plug-in",
+    "creator",
+    "script",
+    "cover",
+    "shotlist"
+  ],
+  "license": "MIT",
+  "author": "Lingwindg <3086751485@qq.com>",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9etro0-arch/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/9etro0-arch/dsh-plugins#readme"
+}
