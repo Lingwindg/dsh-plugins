@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Docx Outline",
+    "description": "Extract heading levels from a Word document and produce a clickable outline."
+  }
+}
