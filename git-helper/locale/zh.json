@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git 助手",
+    "description": "用自然语言生成 git 命令并解释其影响范围。"
+  }
+}
