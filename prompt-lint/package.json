@@ -1,6 +1,6 @@
 {
   "name": "@lingwindg/prompt-lint",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "description": "检查提示词中的歧义、注入风险与 token 浪费。",
   "icon": "icon.svg",
   "keywords": [
