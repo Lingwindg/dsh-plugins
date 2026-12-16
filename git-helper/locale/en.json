@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Git Helper",
+    "description": "Turn a plain-language git request into a command with an explanation of its impact."
+  }
+}
