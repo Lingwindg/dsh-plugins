@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PDF 读书笔记",
+    "description": "读取 PDF 并生成结构化读书笔记与引用页码。"
+  }
+}
