@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Xlsx Clean",
+    "description": "Clean a table in batch: dedupe rows, fill gaps, normalize formats and lint formulas."
+  }
+}
